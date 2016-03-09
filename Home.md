@@ -25,4 +25,4 @@ IBM的Watson想必涉及到人工智能的小伙伴们一定都听说过，这�
 
 3.使用随机森林或GBDT完成“就业智慧决策树模型”部分，搭建Hadoop+Spark部分的搭建以及代码的编写
 
-
+![](https://upload.wikimedia.org/wikipedia/commons/2/24/Model_Xinchen.png)
