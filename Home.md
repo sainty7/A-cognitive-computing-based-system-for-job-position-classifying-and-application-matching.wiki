@@ -25,4 +25,17 @@ IBM的Watson想必涉及到人工智能的小伙伴们一定都听说过，这�
 
 3.使用随机森林或GBDT完成“就业智慧决策树模型”部分，搭建Hadoop+Spark部分的搭建以及代码的编写
 
+下面几张我们目前的作品：
+
+首先是小组成员：
+
+![](https://en.wikipedia.org/wiki/User:Sainty19920318#/media/File:Member_xinchen.png)
+
+之后是爬完信息，并使用Bayes+SVM分类后存入MongoDB，并点击DataPresentation后所得到的分类信息，当点击不同的按钮，会显示不同的数据。
+table使用了angular-js的ng-table
+
+![](https://en.wikipedia.org/wiki/User:Sainty19920318#/media/File:Member_xinchen.png)
+
+最后是项目使用的模型以及相关流程（感谢叶玉婷同学）：
+
 ![](https://upload.wikimedia.org/wikipedia/commons/2/24/Model_Xinchen.png)
